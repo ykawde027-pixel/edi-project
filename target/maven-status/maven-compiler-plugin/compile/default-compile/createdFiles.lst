@@ -1,0 +1,7 @@
+com\dsms\controller\AnalyticsController.class
+com\dsms\controller\AuthController.class
+com\dsms\DsmsApplication.class
+com\dsms\controller\ApiExceptionHandler.class
+com\dsms\controller\StructureController.class
+com\dsms\config\WebConfig.class
+com\dsms\config\AuthInterceptor.class
